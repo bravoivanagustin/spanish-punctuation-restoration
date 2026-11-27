@@ -1,0 +1,51 @@
+{
+  "modelo": "atributos",
+  "corrida": "A2_forma_tokens",
+  "entrada": [
+    "largo",
+    "prop_vocales",
+    "n_acentos",
+    "pos_tilde",
+    "racha_consonantes",
+    "prop_letras_distintas",
+    "doble_consonante_extranjera",
+    "termina_en_mente",
+    "termina_en_cion",
+    "termina_en_ez",
+    "n_tokens"
+  ],
+  "palabras_train": 500000,
+  "palabras_val": 203287,
+  "notas": "RF atributos completo: 10 atributos de forma + n_tokens",
+  "parametros_por_tarea": {
+    "ini": {
+      "n_estimators": 100,
+      "max_depth": 20,
+      "min_samples_split": 5,
+      "random_state": 2026
+    },
+    "fin": {
+      "n_estimators": 100,
+      "max_depth": 20,
+      "min_samples_split": 5,
+      "random_state": 2026
+    },
+    "cap": {
+      "n_estimators": 100,
+      "max_depth": 20,
+      "min_samples_split": 5,
+      "random_state": 2026
+    }
+  },
+  "tiempos_entrenamiento_s": {
+    "ini": 7.6,
+    "fin": 8.0,
+    "cap": 8.4
+  },
+  "f1": {
+    "ini": 0.6288489306953327,
+    "fin": 0.3053405766090265,
+    "cap": 0.3963696080312611,
+    "promedio": 0.4435197051118734
+  }
+}

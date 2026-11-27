@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+type: software
+title: "spanish-punctuation-restoration: punctuation and capitalization restoration for Spanish"
+abstract: >-
+  Restores the opening question mark, the final punctuation (comma, period, question mark) and the
+  capitalization of lowercase, unpunctuated Spanish text. Compares Random Forests on word features and on
+  static mBERT embeddings with unidirectional and bidirectional LSTMs, trained on a 25M-word mix of seven corpora.
+authors:
+  - given-names: "Iván Agustín"
+    family-names: Bravo
+license: MIT
+repository-code: "https://github.com/bravoivanagustin/spanish-punctuation-restoration"
+url: "https://github.com/bravoivanagustin/spanish-punctuation-restoration"
+version: 0.1.0
+keywords:
+  - punctuation restoration
+  - truecasing
+  - spanish
+  - lstm
+  - mbert
